@@ -1,0 +1,1 @@
+Here you will found out the details about the cloud setup GCP and the development using docker
